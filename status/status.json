@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T05:56:44.744Z",
+  "generatedAt": "2026-12-12T22:24:15.827Z",
   "repo": "johnyumang/REPO-JRLY.portfolio",
   "systems": [
     {
@@ -14,17 +14,17 @@
         {
           "label": "Home page",
           "state": "ok",
-          "detail": "HTTP 200 · 201 ms"
+          "detail": "HTTP 200 · 411 ms"
         },
         {
           "label": "Shop page",
           "state": "ok",
-          "detail": "HTTP 200 · 122 ms"
+          "detail": "HTTP 200 · 126 ms"
         },
         {
           "label": "Product page",
           "state": "ok",
-          "detail": "HTTP 200 · 124 ms"
+          "detail": "HTTP 200 · 240 ms"
         }
       ]
     },
@@ -40,7 +40,7 @@
         {
           "label": "Status page",
           "state": "ok",
-          "detail": "HTTP 200 · 208 ms"
+          "detail": "HTTP 200 · 83 ms"
         }
       ]
     },
